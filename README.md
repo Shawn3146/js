@@ -20,7 +20,7 @@
 
 <!-- 方式二：通过 GitHub CDN（生产推荐） -->
 <!-- 从 Gitee 同步到 GitHub 后使用 jsDelivr -->
-<script src="https://cdn.jsdelivr.net/gh/你的GitHub用户名/jshtlist@v1.0.0/jshtlist.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Shawn3146/jshtlist@v1.0.0/jshtlist.min.js"></script>
 ```
 
 ### 2. 注入默认样式（可选但推荐）
@@ -135,7 +135,7 @@ var row = cur.fetchone();  // 获取第 2 行
   <h1>JsHtList 数据库演示</h1>
   <div id="app"></div>
 
-  <script src="https://gitee.com/shawn_python/ht/raw/master/jshtlist/jshtlist.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/Shawn3146/jshtlist@v1.0.0/jshtlist.min.js"></script>
   <script>
     // 注入样式
     JsHtList.injectStyles();
